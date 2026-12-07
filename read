@@ -1,0 +1,333 @@
+# System Programming Toolkit
+
+A Java-based desktop application developed to demonstrate fundamental System Programming concepts through an interactive graphical user interface (GUI).
+
+The project combines five major system programming modules: Process Management, Thread Management, File Management, Memory Management, and Remote Method Invocation (RMI).
+
+The application was developed using Java and Java Swing, with a modular architecture that makes each system programming concept independently accessible.
+
+---
+
+## Project Overview
+
+The System Programming Toolkit provides a practical demonstration of how operating systems and applications manage processes, threads, files, memory, and communication between distributed applications.
+
+### Project Objectives
+
+- Demonstrate fundamental system programming concepts.
+- Understand process creation and management.
+- Explore multithreading and concurrent execution.
+- Implement file handling operations.
+- Understand memory allocation and management.
+- Implement client-server communication using Java RMI.
+- Develop an interactive desktop application using Java Swing.
+
+---
+
+## Technologies Used
+
+- **Programming Language:** Java
+- **GUI Framework:** Java Swing
+- **Remote Communication:** Java RMI
+- **Build Tool:** Apache Maven
+- **Development Environment:** Visual Studio Code
+- **Java Version:** JDK 17 or later
+
+---
+
+## Application Interface
+
+The application provides a central graphical interface that allows users to navigate between the five system programming modules.
+
+![Main Menu](screenshots/main-menu.png)
+
+---
+
+# System Programming Modules
+
+## 1. Process Management
+
+### Description
+
+This module demonstrates the management of processes within a computing environment.
+
+A process is a program that is currently being executed by the operating system.
+
+The module provides an interface for interacting with process management operations and understanding how running processes are handled.
+
+### Key Concepts
+
+- Process creation.
+- Process execution.
+- Process monitoring.
+- Process termination.
+- Process identification (PID).
+
+### Screenshot
+
+![Process Management](screenshots/process-management.png)
+
+---
+
+## 2. Thread Management
+
+### Description
+
+This module demonstrates multithreading in Java.
+
+A thread is a lightweight unit of execution within a process. Multiple threads can execute concurrently, allowing applications to perform different tasks efficiently.
+
+The module demonstrates how threads are created, started, and managed.
+
+### Key Concepts
+
+- Thread creation.
+- Thread execution.
+- Concurrent processing.
+- Thread synchronization.
+- Thread lifecycle.
+
+### Screenshot
+
+![Thread Management](screenshots/thread-management.png)
+
+---
+
+## 3. File Management
+
+### Description
+
+This module demonstrates file handling operations using Java.
+
+File management allows applications to create, read, write, and manage files stored on a computer.
+
+The module provides an interface for interacting with file operations and understanding how applications handle persistent data.
+
+### Key Concepts
+
+- File creation.
+- Reading files.
+- Writing files.
+- File deletion.
+- File handling using Java I/O.
+
+### Screenshot
+
+![File Management](screenshots/file-management.png)
+
+---
+
+## 4. Memory Management
+
+### Description
+
+This module demonstrates fundamental memory management concepts in Java.
+
+Memory management involves allocating, using, monitoring, and releasing memory resources during program execution.
+
+The module provides a practical way to explore memory usage and understand how Java applications interact with available memory.
+
+### Key Concepts
+
+- Memory allocation.
+- Memory usage monitoring.
+- Heap memory.
+- Stack memory.
+- Java garbage collection.
+
+### Screenshot
+
+![Memory Management](screenshots/memory-management.png)
+
+---
+
+## 5. Remote Method Invocation (RMI) Management
+
+### Description
+
+This module demonstrates distributed computing and client-server communication using Java Remote Method Invocation (RMI).
+
+RMI allows one Java application to invoke methods on an object running in another Java application.
+
+The implementation uses a simple banking system to demonstrate remote service access.
+
+The banking service supports operations such as:
+
+- Checking account balance.
+- Depositing money.
+- Withdrawing money.
+
+### RMI Architecture
+
+The implementation consists of the following components:
+
+**Remote Interface:** Defines the methods that can be accessed remotely.
+
+**Remote Implementation:** Contains the actual banking logic.
+
+**RMI Server:** Creates the RMI Registry and registers the banking service on port 1099.
+
+**RMI Client:** Connects to the registry, locates the banking service, and invokes remote methods.
+
+### How It Works
+
+1. The server starts and creates the RMI Registry.
+2. The banking service is initialized and registered.
+3. The client connects to the registry.
+4. The client looks up the banking service.
+5. The client invokes banking operations remotely.
+6. The server processes the requests and returns the results.
+
+### Screenshot
+
+![RMI Banking System](screenshots/rmi-banking.png)
+
+---
+
+## Programming Concepts Demonstrated
+
+The project applies several fundamental programming and object-oriented programming concepts.
+
+| Concept | Description |
+|---|---|
+| Classes and Objects | Organizing code using object-oriented structures. |
+| Encapsulation | Protecting data through controlled access. |
+| Inheritance | Reusing functionality through class relationships. |
+| Polymorphism | Using common interfaces for different implementations. |
+| Abstraction | Hiding implementation details. |
+| Methods | Implementing reusable operations. |
+| Constructors | Initializing objects. |
+| Exception Handling | Managing runtime errors. |
+| Multithreading | Supporting concurrent execution. |
+| File Handling | Performing file input and output. |
+| Networking | Enabling communication between applications. |
+
+---
+
+## Project Structure
+
+```text
+SystemProgrammingToolkit/
+│
+├── src/
+│   ├── ui/
+│   │   ├── MainMenu.java
+│   │   ├── ProcessManagement.java
+│   │   ├── ThreadManagement.java
+│   │   ├── FileManagement.java
+│   │   ├── MemoryManagement.java
+│   │   └── RMIManagement.java
+│   │
+│   └── rmi/
+│       ├── RMIServer.java
+│       ├── RMIClient.java
+│       ├── RemoteInterface.java
+│       └── RemoteImplementation.java
+│
+├── screenshots/
+│   ├── main-menu.png
+│   ├── process-management.png
+│   ├── thread-management.png
+│   ├── file-management.png
+│   ├── memory-management.png
+│   └── rmi-banking.png
+│
+├── pom.xml
+├── .gitignore
+└── README.md
+```
+
+---
+
+## Requirements
+
+Before running the application, ensure you have:
+
+- Java Development Kit (JDK 17 or later).
+- Apache Maven.
+- Visual Studio Code or another Java IDE.
+
+---
+
+## Installation and Execution
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/ambrose-cpu/SystemProgrammingToolkit.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd SystemProgrammingToolkit
+```
+
+### 3. Compile the Project
+
+```bash
+mvn clean compile
+```
+
+### 4. Run the Application
+
+Run the main menu class:
+
+```bash
+mvn exec:java -Dexec.mainClass="ui.MainMenu"
+```
+
+If the Maven Exec plugin is not configured, run the main class directly through your IDE or configure the plugin in `pom.xml`.
+
+### Running the RMI Module
+
+Start the RMI server first:
+
+```bash
+mvn exec:java -Dexec.mainClass="rmi.RMIServer"
+```
+
+Open another terminal and start the client:
+
+```bash
+mvn exec:java -Dexec.mainClass="rmi.RMIClient"
+```
+
+The client should connect to the server and access the registered banking service.
+
+---
+
+## Learning Outcomes
+
+Through this project, the following practical skills were developed:
+
+- Java application development.
+- Object-oriented programming.
+- Process and thread management.
+- File handling and input/output operations.
+- Understanding memory management.
+- Distributed computing.
+- Client-server architecture.
+- Java Remote Method Invocation.
+- GUI development using Java Swing.
+- Debugging and exception handling.
+- Modular software development.
+
+---
+
+## Author
+
+**Ambrose Opondo**
+
+
+GitHub: [ambrose-cpu](https://github.com/ambrose-cpu)
+
+---
+
+## Acknowledgement
+
+This project was developed as part of the System Programming coursework to demonstrate the practical application of system programming concepts using Java.
+
+---
+
+**System Programming Toolkit — Exploring the interaction between software, processes, threads, memory, files, and distributed systems.**
